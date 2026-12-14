@@ -5,9 +5,9 @@ class Solution:
         # Derivative:         f'(x) = 2x
         # Update rule:        x = x - learning_rate * f'(x)
         # Round final answer to 5 decimal places
-        
+        x = float(init)
         for _ in range(iterations):
-            d_f = 2 * init
-            init -= learning_rate * d_f
+            d_f = 2 * x
+            x -= learning_rate * d_f
 
-        return round(init, 5)
+        return round(x, 5)
