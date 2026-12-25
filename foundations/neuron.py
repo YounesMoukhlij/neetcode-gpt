@@ -14,8 +14,8 @@ class Solution:
         # ReLU: max(0, z)
         # return round(your_answer, 5)
         z = np.dot(x, w) + b
-        func: float= 0
-        # print(activation)
+        func: float = 0
+
         if activation == "sigmoid":
             func = 1 / (1 + np.exp(-z))
         elif activation == "relu":
